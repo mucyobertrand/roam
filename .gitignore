@@ -45,4 +45,4 @@ example
 .claude/
 .agents/
 
-.env.local
+config.bat

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "deploy:blueprints": "sanity blueprints deploy --fn-installer pnpm",
-    "dev:functions": "sanity functions dev",
+    "dev:functions": "node init && sanity functions dev",
     "test:functions": "sanity functions test classify-conversations --with-user-token"
   },
   "dependencies": {
