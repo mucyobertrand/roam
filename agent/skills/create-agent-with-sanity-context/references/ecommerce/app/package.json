@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "next build",
+    "build": "node init && next build",
     "check:lint": "eslint .",
     "check:lint:fix": "eslint . --fix",
     "check:types": "tsc --noEmit",
-    "dev": "next dev",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "start": "node init && next start",
     "typegen": "sanity typegen generate"
   },
   "prettier": "@sanity/prettier-config",
